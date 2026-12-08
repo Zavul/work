@@ -1,0 +1,9 @@
+a = int(input("Enter age"))
+if (a>=60):
+    print("unc")
+elif (a>=18)and(a<60):
+    print("adult")
+elif (a>=3)and(a<18):
+    print("Kid")
+else:
+    print("infant")

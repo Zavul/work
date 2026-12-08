@@ -1,0 +1,14 @@
+int_m = int(input("Enter interview marks"))
+che_m = int(input("Enter chemistry marks"))
+bio_m = int(input("Enter bio marks"))
+mat_m = int(input("Enter math marks"))
+phy_m = int(input("Enter physics marks"))
+
+if (int_m >= 80 and che_m >= 80 and bio_m >= 80 and mat_m >= 80 and phy_m >= 80):
+    print("Accepted")
+elif (int_m >= 70 and che_m >= 70 and bio_m >= 70 and mat_m >= 70 and phy_m >= 70):
+    print("waiting list")
+elif (int_m >= 50 and che_m >= 50 and bio_m >= 50 and mat_m >= 50 and phy_m >= 50):
+    print("Further assesment")
+else:
+    print("Denied")

@@ -1,0 +1,7 @@
+age = int(input("enter your age"))
+if (age <= 12):
+    print("child")
+elif (13<=age<=19):
+    print("Teen")
+elif(age >= 20):
+    print("adult")

@@ -1,0 +1,47 @@
+class triangle:
+    def getdata(self):
+        self.b = int(input("Bt"))
+        self.h = int(input("Ht"))
+class Area(triangle):
+    def calc (self):
+        self.a = ((self.b*self.h)/2)
+    def display(self):
+        print("Area is",self.a)
+A = Area()
+A.getdata()
+A.calc()
+A.display()
+
+
+class rectangle:
+    l = int(input("L"))
+    b = int(input("B"))
+class Area(rectangle):
+    a = rectangle.l * rectangle.b
+    def display(self):
+        print("Area is",self.a)
+A = Area()
+A.display()
+
+c = int(input("1.rectangle \n 2.triangle"))
+
+
+class rectum:
+    def getdata(self):
+        self.b = int(input("enter b"))
+        self.l = int(input("enter l"))
+class area(rectum):
+    def calc(self):
+        self.a = self.l * self.b
+    def tricalc(self):
+        self.a = (self.b*self.l)/2
+    def display(self):
+        print("Area is",self.a)
+        
+A = area()
+A.getdata()
+if c == 1:
+    A.calc
+elif c == 2:
+    A.tricalc()
+A.display

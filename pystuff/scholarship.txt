@@ -1,0 +1,6 @@
+a = int(input("Enter your Exam marks"))
+b = int(input("Enter your attendance percentage"))
+if (a>=85)and(b>=90):
+    print("Scholarship")
+else:
+    print("NO")

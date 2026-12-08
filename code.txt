@@ -1,0 +1,20 @@
+a = int(input("give me a number"))
+b = int(input("another number"))
+tot = a + b
+sub = a - b
+divi = a / b
+mul = a * b
+div = a // b
+mod = a % b
+print ("what do you want to do with those numbers?")
+match choice:
+  case "Total of the two":
+    print(tot)
+  case "Subtract b from a":
+    print(sub)
+  case "Divide a by b":
+    print(divi)
+  case "Return quotient of a divided by b":
+    print(div)
+  case "MOD a and b":
+    print(mod)

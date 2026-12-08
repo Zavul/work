@@ -1,0 +1,3 @@
+a = int(input("enter total"))
+discount = a*0.1
+print ("with 10% its",discount)

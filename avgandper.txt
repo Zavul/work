@@ -1,0 +1,10 @@
+isl_m = int(input("Enter islam marks"))
+eng_m = int(input("Enter english marks"))
+sci_m = int(input("Enter science marks"))
+mat_m = int(input("Enter math marks"))
+dhi_m = int(input("Enter dhivehi marks"))
+
+total = isl_m+eng_m+sci_m+mat_m+dhi_m
+avg = total / 5
+per = (total / 500)*100
+print ("avg is",avg,"percentage is",per)
